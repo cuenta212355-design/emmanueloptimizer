@@ -1,0 +1,3 @@
+# Emmanuel Optimizer
+
+Sitio web y panel de administración. Consulta `LEEME_DESCARGAS.md` para configurar la publicación de instaladores mediante GitHub Releases.
